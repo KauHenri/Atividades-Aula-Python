@@ -1,0 +1,5 @@
+Ana,Engenheira,7500
+Pedro,Engenheira,8500
+Carlos,Gerente,9500
+Mariana,Gerente,9800
+Luciana,Engenheira,7800

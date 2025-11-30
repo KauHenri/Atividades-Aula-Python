@@ -1,0 +1,3 @@
+João,7.5
+Maria,8.2
+Carlos,6.9

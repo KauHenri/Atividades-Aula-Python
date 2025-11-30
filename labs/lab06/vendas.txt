@@ -1,0 +1,4 @@
+Camiseta,5
+Calça,3
+Camiseta,2
+Jaqueta,4

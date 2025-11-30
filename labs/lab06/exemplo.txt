@@ -1,0 +1,2 @@
+Python é divertido.
+Aprendendo a contar linhas e palavras.

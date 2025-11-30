@@ -1,0 +1,5 @@
+Camisa,Roupas,50
+Calça,Roupas,20
+Tenis,Calçados,15
+Sapatilha,Calçados,5
+Jaqueta,Roupas,10
